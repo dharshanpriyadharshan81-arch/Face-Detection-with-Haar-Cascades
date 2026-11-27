@@ -1,3 +1,51 @@
+# Face Detection using Haar Cascades with OpenCV and Matplotlib
+## Name: PRIYADHARSHAN U
+## Reg no: 212225220075
+## Aim
+
+To write a Python program using OpenCV to perform the following image manipulations:  
+i) Extract ROI from an image.  
+ii) Perform face detection using Haar Cascades in static images.  
+iii) Perform eye detection in images.  
+iv) Perform face detection with label in real-time video from webcam.
+
+## Software Required
+
+- Anaconda - Python 3.7 or above  
+- OpenCV library (`opencv-python`)  
+- Matplotlib library (`matplotlib`)  
+- Jupyter Notebook or any Python IDE (e.g., VS Code, PyCharm)
+
+
+## Algorithm
+
+```
+1. Import the required libraries such as OpenCV, NumPy, Matplotlib and OS.
+
+2. Read the input image using cv2.imread().
+
+3. Convert the original image from BGR to RGB and display it.
+
+4. Extract the Region of Interest (ROI) using array slicing.
+
+5. Create a mask and perform image segmentation using cv2.bitwise_and().
+
+6. Convert the image into grayscale using cv2.cvtColor().
+
+7. Apply Gaussian Blur to reduce noise in the image.
+
+8. Perform Canny Edge Detection and find contours using OpenCV functions.
+
+9. Load the MobileNet-SSD model and detect objects with confidence greater than 0.5.
+
+10. Draw bounding boxes with object labels and display the final output images using Matplotlib.
+
+```
+  
+
+## Program
+
+```
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -119,3 +167,19 @@ else:
    plt.title("Object Detection (MobileNet-SSD)")
    plt.axis('off')
    plt.show()
+```
+## Output
+<img width="337" height="412" alt="Screenshot 2026-11-27 122844" src="https://github.com/user-attachments/assets/2f44c730-6855-4e8b-93c7-becf79a96011" />
+
+<img width="348" height="432" alt="Screenshot 2026-11-27 122852" src="https://github.com/user-attachments/assets/ab317522-db85-4510-8ca7-ae92a7387f1c" />
+
+<img width="277" height="425" alt="Screenshot 2026-11-27 122909" src="https://github.com/user-attachments/assets/cfd30c70-1486-4b42-b664-39b796b7d829" />
+
+<img width="736" height="578" alt="Screenshot 2026-11-27 122926" src="https://github.com/user-attachments/assets/c83ce85e-eac9-4c0a-b71a-5d58079051f0" />
+
+
+
+
+
+## Result :
+Thus, to write a Python program using OpenCV to perform image manipulations for the given objectives is executed sucessfully.
